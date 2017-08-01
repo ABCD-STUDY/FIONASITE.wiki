@@ -130,8 +130,8 @@ Is there a network diagram we can use to show how FIONA is integrated?
 
 You can use one of the following two options for integrating the FIONA system into your site network.
 
-![Network 1](/images/network1.png "Network Layout 1")
+![Network Diagram 1](https://github.com/ABCD-STUDY/FIONASITE/raw/master/images/network1.png)
 
-![Network 2](/images/network2.png "Network Layout 2")
+![Network Diagram 2](https://github.com/ABCD-STUDY/FIONASITE/raw/master/images/network2.png)
 
 
